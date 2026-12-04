@@ -1,3 +1,3 @@
-module github.com/golibs.io/uuid
+module golibs.io/uuid
 
 require github.com/google/uuid v1.0.0
